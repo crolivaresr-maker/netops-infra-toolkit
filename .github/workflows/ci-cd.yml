@@ -59,8 +59,8 @@ jobs:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         with:
           args: >
-            -Dsonar.projectKey=Yvnggkrixxd_netops-infra-toolkit
-            -Dsonar.organization=Yvnggkrixxd
+            -Dsonar.projectKey=crolivaresr-maker_netops-infra-toolkit2
+            -Dsonar.organization=crolivaresr-maker
 
   snyk-security:
     name: Escaneo de Seguridad (Snyk)
